@@ -1,0 +1,9 @@
+{
+  "name": "library_mt",
+  "version": "1.0.0",
+  "description": "美团渠道 HAR，按 library 协议样式本地实现",
+  "main": "Index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}

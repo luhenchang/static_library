@@ -1,0 +1,1 @@
+{  "name": "library",  "version": "1.0.0",  "description": "聚合层：定义协议样式，动态加载各渠道 HAR 并强转",  "main": "Index.ets",  "author": "",  "license": "Apache-2.0",  "dependencies": {//    "library_har": "file:../library_har",////    "library_mt": "file:../library_mt"  }}

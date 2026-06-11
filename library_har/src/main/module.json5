@@ -1,0 +1,9 @@
+{
+  "module": {
+    "name": "library_har",
+    "type": "har",
+    "deviceTypes": [
+      "default"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "description": "应用入口，调用 library 接口",
+  "main": "",
+  "author": "",
+  "license": "",
+  "dependencies": {
+    "library": "file:../library"
+  }
+}
